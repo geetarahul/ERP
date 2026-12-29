@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="BuildingBlocks/ERP.CQRS/ERP.CQRS.csproj" Id="18d814d1-b135-4bff-9230-254222fdb76a" />
+  </Folder>
+  <Folder Name="/User/">
+    <Project Path="User/User.API/User.API.csproj" Id="e283973a-fcce-47ca-b742-afe42df72a11" />
+    <Project Path="User/User.Application/User.Application.csproj" Id="ea7d5e06-7bd3-4458-9cfa-bc7adff8fbf8" />
+    <Project Path="User/User.Domain/User.Domain.csproj" Id="d356ec66-97a5-40d6-938e-edf4eba7183c" />
+    <Project Path="User/User.Infrastructure/User.Infrastructure.csproj" Id="df6aaf1d-18fe-42fd-b925-1d82a8a5b38b" />
+  </Folder>
+</Solution>
